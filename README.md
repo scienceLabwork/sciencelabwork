@@ -7,7 +7,7 @@ Not demos. Not toy projects. Real systems that handle data, users, and constrain
 I sit at the intersection of **software engineering, machine learning, and product thinking**.  
 My focus is simple: build reliable systems, understand the data behind them, and make decisions that scale.
 
-![](https://komarev.com/ghpvc/?username=sciencelabwork) ![https://bit.ly/4jJITAi](https://img.shields.io/badge/Download-Resume-blue?style=flat&logo=adobeacrobatreader)
+![](https://komarev.com/ghpvc/?username=sciencelabwork) [![Download Resume](https://img.shields.io/badge/Download-Resume-blue?style=flat&logo=adobeacrobatreader)](https://bit.ly/4jJITAi)
 
 ---
 
